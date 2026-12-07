@@ -1,0 +1,1 @@
+Protein Crave school demo. Run START_WINDOWS.bat or python -m streamlit run app.py after installing requirements. Seasonal cookie pictures reuse existing illustrations; merchandise and gift boxes use icon mockups. All prices, nutrition and sales are fictional. No real payments.
